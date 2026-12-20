@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.auto.tfvars
+secrets.tfvars
+crash.log
+
+# Credentials and secrets
+*.pem
+.env
+.env.*
+credentials
+secrets.json
+
+# Operating system and editors
+.DS_Store
+.vscode/
+.idea/
